@@ -174,6 +174,7 @@ Signed,
 - Matthieu Collé, @raiseandfall (Software Engineer)
 - Ian Cook, @nai888 (Software Dev)
 - Alan Coopersmith, @alanc (X.Org maintainer)
+- Isaac Corbrey, @icorbrey (Software engineer & community leader for @jj-vcs)
 - Joe Corcoran, @joecorcoran (software engineer, Travis CI, Ruby)
 - Frances Coronel, @fvcproductions (Co-Director, Techqueria)
 - Dalia Coss, @daliacoss (Software Engineer)
